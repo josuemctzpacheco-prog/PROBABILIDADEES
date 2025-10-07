@@ -1,2 +1,0 @@
-# PROBABILIDADEES
-tareas de bioestadistica 
